@@ -47,6 +47,8 @@ The website includes:
 8. Enquiry Form
 9. Footer
 
+A separate brochure page is also included to present the current brochure artwork.
+
 ## Services
 
 VD Designs offers the following creative services:
@@ -103,6 +105,7 @@ These are proposed student-studio rates, not fixed quotations. Final pricing dep
 ```text
 N230832-labtask2/
 ├── index.html
+├── brochure.html
 ├── css/
 │   └── style.css
 ├── js/
