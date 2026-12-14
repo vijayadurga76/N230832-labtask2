@@ -144,7 +144,7 @@ https://github.com/vijayadurga76/N230832-labtask2
 **Live Website:**  
 https://vijayadurga76.github.io/N230832-labtask2/
 
-## Viva Notes
+## About Technologies
 
 **HTML5:**  
 `index.html` contains the website structure, semantic sections, navigation, portfolio cards, pricing and labelled enquiry form.
