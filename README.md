@@ -1,7 +1,7 @@
 # VD Designs
 
 **Student:** Panem Vijaya Durga  
-**Student ID:** N230832
+**Student ID:** N230832  
 **Startup:** VD Designs  
 **Tagline:** *Designing Visions. Defining Brands.*
 
@@ -49,7 +49,7 @@ The website includes:
 
 ## Services
 
-VD Designs offers creative services such as:
+VD Designs offers the following creative services:
 
 - Brand Identity Design
 - Event Posters and Campaigns
@@ -101,7 +101,7 @@ These are proposed student-studio rates, not fixed quotations. Final pricing dep
 ## Folder Structure
 
 ```text
-N230832-VD-Designs/
+N230832-labtask2/
 ├── index.html
 ├── css/
 │   └── style.css
@@ -111,17 +111,27 @@ N230832-VD-Designs/
 │   ├── vd-designs-logo.png
 │   ├── favicon.svg
 │   └── portfolio images
+├── screenshots/
+│   └── mobile.jpg
 └── README.md
 ```
 
 ## How to Run Locally
 
-1. Download or extract the project ZIP file.
+1. Download or extract the project.
 2. Open the project folder in Visual Studio Code.
 3. Open `index.html` using the Live Server extension.
 4. Ensure an internet connection is available for Google Fonts.
 
 All website code and project images are stored locally.
+
+## Website Preview
+
+### Mobile View
+
+The following screenshot shows the VD Designs website displayed in a mobile browser.
+
+![VD Designs Mobile Website Screenshot](screenshots/mobile.jpg)
 
 ## Live Website
 
@@ -129,7 +139,7 @@ All website code and project images are stored locally.
 https://github.com/vijayadurga76/N230832-labtask2
 
 **Live Website:**  
-To be added after GitHub Pages deployment.
+https://vijayadurga76.github.io/N230832-labtask2/
 
 ## Viva Notes
 
